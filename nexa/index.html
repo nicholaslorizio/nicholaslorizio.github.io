@@ -28,7 +28,7 @@
   "name": "Astute Nexa",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Windows 10, Windows 11, macOS 11 or newer, Linux",
-  "softwareVersion": "0.1.0",
+  "softwareVersion": "0.2.0",
   "license": "https://www.gnu.org/licenses/agpl-3.0.html",
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
   "downloadUrl": "https://github.com/nicholaslorizio/astute-nexa/raw/main/download/Astute-Nexa-Setup.exe",
@@ -56,13 +56,14 @@
 <div class="wrap page-head">
   <p class="eyebrow">Free and open source</p>
   <h1>Astute Nexa</h1>
-  <p class="lede">A free alternative to Microsoft 365. Seven apps in one workspace on your computer, with one installer and nothing else to set up. It opens and saves .docx, .xlsx and .pptx, and your data stays on your computer.</p>
+  <p class="lede">A free alternative to Microsoft 365. Seven apps in one workspace: use it in your browser with nothing to install, or download it and keep your data on your own computer. It opens and saves .docx, .xlsx and .pptx, and you can connect your own Claude to it.</p>
   <div class="btns" style="margin-top:20px">
-    <a class="btn btn-primary" href="https://github.com/nicholaslorizio/astute-nexa/raw/main/download/Astute-Nexa-Setup.exe">Download for Windows</a>
+    <a class="btn btn-primary" href="https://astute-nexa.onrender.com/cloud">Use it free in your browser</a>
+    <a class="btn btn-ghost" href="https://github.com/nicholaslorizio/astute-nexa/raw/main/download/Astute-Nexa-Setup.exe">Download for Windows</a>
     <a class="btn btn-ghost" href="#mac">Mac</a>
     <a class="btn btn-ghost" href="#linux">Linux</a>
   </div>
-  <p class="detail" style="margin-top:12px">Version 0.1 · Free under AGPL-3.0 · <a href="https://github.com/nicholaslorizio/astute-nexa">See the source code</a></p>
+  <p class="detail" style="margin-top:12px">Version 0.2 · Free under AGPL-3.0 · <a href="https://astute-nexa.onrender.com/cloud">astute-nexa.onrender.com/cloud</a> · <a href="https://github.com/nicholaslorizio/astute-nexa">See the source code</a></p>
 </div>
 <section>
   <div class="wrap">
@@ -71,17 +72,18 @@
 <div class="card"><h3>Write</h3><p>Documents with headings, lists, tables, images, links and version history. Opens and saves .docx.</p></div>
 <div class="card"><h3>Grid</h3><p>Spreadsheets with 73 built-in functions, several sheets, formatting and charts. Opens and saves .xlsx and .csv.</p></div>
 <div class="card"><h3>Deck</h3><p>Slide decks with five themes, shapes and images, and a full-screen presenter. Opens and saves .pptx.</p></div>
-<div class="card"><h3>Huddle</h3><p>Team channels, direct messages, threads, reactions, file sharing, and voice and video calls with screen sharing.</p></div>
+<div class="card"><h3>Huddle</h3><p>Team channels, direct messages, threads, reactions, file sharing, and voice and video calls with screen sharing. Call notes write down what people say, and everyone in the call sees when they&rsquo;re on.</p></div>
 <div class="card"><h3>Relay</h3><p>Mail with threads, drafts, attachments and search.</p></div>
 <div class="card"><h3>Cadence</h3><p>Calendars with invites, RSVPs, free/busy, repeating events, and .ics import and export.</p></div>
 <div class="card"><h3>Vault</h3><p>All your files in one place, with folders, version history, share links and Trash.</p></div>
+<div class="card"><h3>Your own Claude</h3><p>Connect Claude to your workspace to find files, draft documents and mail, and turn call notes into a summary with action items. Claude&rsquo;s edits wait for a person to accept them. <a href="https://github.com/nicholaslorizio/astute-nexa#use-your-own-claude-in-nexa">How to connect it</a>.</p></div>
     </div>
   </div>
 </section>
 <section>
   <div class="wrap">
     <h2 id="windows">Install it on Windows</h2>
-    <p class="detail">Windows 10 and 11 · 29 MB</p>
+    <p class="detail">Windows 10 and 11 · 31 MB</p>
     <ol class="timeline">
 <li><div class="role">1. Download</div><div class="desc">Click <a href="https://github.com/nicholaslorizio/astute-nexa/raw/main/download/Astute-Nexa-Setup.exe">Download free for Windows</a>. If your browser asks, choose Keep.</div></li>
 <li><div class="role">2. Open the file</div><div class="desc">Windows may show &ldquo;Windows protected your PC&rdquo; because Nexa is new and not yet signed. Click More info, then Run anyway.</div></li>
@@ -93,7 +95,7 @@
 <section>
   <div class="wrap">
     <h2 id="mac">Install it on a Mac</h2>
-    <p class="detail">macOS 11 or newer · about 60 MB. Not sure which Mac you have? Apple menu, About This Mac shows Chip: Apple or Processor: Intel.</p>
+    <p class="detail">macOS 11 or newer · about 66 MB. Not sure which Mac you have? Apple menu, About This Mac shows Chip: Apple or Processor: Intel.</p>
     <div class="btns" style="margin:14px 0 6px">
       <a class="btn btn-primary" href="https://github.com/nicholaslorizio/astute-nexa/raw/main/download/Astute-Nexa-Mac-AppleSilicon.zip">Download for Apple silicon (M1 or newer)</a>
       <a class="btn btn-ghost" href="https://github.com/nicholaslorizio/astute-nexa/raw/main/download/Astute-Nexa-Mac-Intel.zip">Download for Intel Macs</a>
@@ -111,12 +113,12 @@
     <h2 id="linux">Install it on Linux</h2>
     <p class="detail">64-bit Linux</p>
     <div class="btns" style="margin:14px 0 6px">
-      <a class="btn btn-primary" href="https://github.com/nicholaslorizio/astute-nexa/raw/main/download/astute-nexa_0.1.0_amd64.deb">Download for Ubuntu and Debian (.deb)</a>
+      <a class="btn btn-primary" href="https://github.com/nicholaslorizio/astute-nexa/raw/main/download/astute-nexa_0.2.0_amd64.deb">Download for Ubuntu and Debian (.deb)</a>
       <a class="btn btn-ghost" href="https://github.com/nicholaslorizio/astute-nexa/raw/main/download/Astute-Nexa-Linux-x64.tar.gz">Download for other Linux (.tar.gz)</a>
     </div>
     <ol class="timeline">
-<li><div class="role">Ubuntu, Debian, Mint, Pop!_OS</div><div class="desc">Double-click the .deb, click Install, then open Astute Nexa from your app menu. 37 MB.</div></li>
-<li><div class="role">Any other Linux</div><div class="desc">Unpack the .tar.gz and run ./install.sh in the folder. It installs for your user with no password and adds Astute Nexa to your app menu. 62 MB.</div></li>
+<li><div class="role">Ubuntu, Debian, Mint, Pop!_OS</div><div class="desc">Double-click the .deb, click Install, then open Astute Nexa from your app menu. 39 MB.</div></li>
+<li><div class="role">Any other Linux</div><div class="desc">Unpack the .tar.gz and run ./install.sh in the folder. It installs for your user with no password and adds Astute Nexa to your app menu. 66 MB.</div></li>
     </ol>
     <p class="detail">Nexa opens in its own window when Chrome, Chromium, Edge or Brave is installed.</p>
   </div>
@@ -126,11 +128,11 @@
     <div class="cta">
       <div>
         <p class="eyebrow">What&rsquo;s next</p>
-        <h2>Version 0.1 runs on your own computer</h2>
-        <p>Try every app on your own today. Chat between users comes with the cloud version, and cross-company chat is coming with paid plans.</p>
+        <h2>Use it in your browser or on your computer</h2>
+        <p>The online version needs no install: make a workspace and invite your team with one link, with chat and video calls between users. The download updates itself. Cross-company chat is coming with paid plans.</p>
       </div>
       <div class="cta-action">
-        <a class="btn btn-primary" href="#windows">Get it free</a>
+        <a class="btn btn-primary" href="https://astute-nexa.onrender.com/cloud">Use it free in your browser</a>
         <a class="btn btn-ghost" href="/contact/" style="margin-top:10px">Talk to Nicholas</a>
       </div>
     </div>
