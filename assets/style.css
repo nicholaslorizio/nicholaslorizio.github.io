@@ -131,3 +131,5 @@ p { margin: 0 0 16px; }
   .lede { font-size: 17.5px; }
   section { padding: 44px 0; }
 }
+.app-list { padding-left: 20px; margin: 8px 0 24px; }
+.app-list li { margin: 6px 0; line-height: 1.5; }
